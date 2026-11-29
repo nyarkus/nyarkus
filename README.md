@@ -14,13 +14,13 @@
 <!--START_SECTION:waka-->
 
 ```fs
-Total Time: 6 hrs 44 mins
+Total Time: 10 hrs 27 mins
 
-C#               5 hrs 43 mins   █████████████████████▒░░░   84.97 %
-Markdown         17 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 %
-Git Config       16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 %
-Python           16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 %
-Tscn file        6 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.64 %
+C#               5 hrs 59 mins   █████████████▓░░░░░░░░░░░   54.56 %
+Java             2 hrs 19 mins   █████▒░░░░░░░░░░░░░░░░░░░   21.26 %
+Python           52 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 %
+Markdown         43 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.57 %
+Git Config       17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.70 %
 ```
 
 <!--END_SECTION:waka-->
