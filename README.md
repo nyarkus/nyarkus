@@ -14,13 +14,13 @@
 <!--START_SECTION:waka-->
 
 ```fs
-Total Time: 24 hrs 25 mins
+Total Time: 27 hrs 32 mins
 
-C#                        17 hrs 31 mins  █████████████████▓░░░░░░░   71.16 %
-Java                      2 hrs 19 mins   ██▒░░░░░░░░░░░░░░░░░░░░░░   09.47 %
-Python                    35 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.44 %
-YAML                      35 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
-Godot Resource            29 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.03 %
+C#                        20 hrs 14 mins  ██████████████████▒░░░░░░   72.98 %
+Java                      2 hrs 19 mins   ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 %
+YAML                      48 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.92 %
+Python                    35 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
+Godot Resource            29 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
 ```
 
 <!--END_SECTION:waka-->
