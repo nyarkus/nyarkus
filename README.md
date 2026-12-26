@@ -14,13 +14,13 @@
 <!--START_SECTION:waka-->
 
 ```fs
-Total Time: 33 hrs 55 mins
+Total Time: 34 hrs 30 mins
 
-C#                        29 hrs 1 min    █████████████████████▒░░░   85.18 %
-YAML                      1 hr 16 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 %
-Godot Resource            39 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.95 %
-GodotProject file         36 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.81 %
-Csproj                    32 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
+C#                        29 hrs 15 mins  █████████████████████░░░░   84.41 %
+YAML                      1 hr 16 mins    █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 %
+Godot Resource            39 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
+GodotProject file         36 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.78 %
+Csproj                    32 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.55 %
 ```
 
 <!--END_SECTION:waka-->
